@@ -793,11 +793,11 @@
           <div class="filters filters--stack" role="group"
                aria-label="Filtrar projetos por domínio" data-pf-filters>
             <button class="filter" type="button" data-pf-dom="destaque" aria-pressed="true">Destaques</button>
+            <button class="filter" type="button" data-pf-dom="todos"    aria-pressed="false">Todos</button>
             <button class="filter" type="button" data-pf-dom="seg"      aria-pressed="false">Segurança</button>
             <button class="filter" type="button" data-pf-dom="cloud"    aria-pressed="false">Cloud</button>
             <button class="filter" type="button" data-pf-dom="auto"     aria-pressed="false">Automação</button>
             <button class="filter" type="button" data-pf-dom="dev"      aria-pressed="false">Desenvolvimento</button>
-            <button class="filter" type="button" data-pf-dom="antigo"   aria-pressed="false">Anteriores</button>
           </div>
 
           <div class="pf" data-pf-root>
@@ -964,11 +964,6 @@
               <div class="cf__nav">
                 <div class="cf__dots" role="group" aria-label="Ir para um projeto" data-cf-dots></div>
               </div>
-
-              <label class="cf__scrub">
-                <span class="sr-only">Percorrer os projetos</span>
-                <input type="range" min="0" max="0" value="0" step="1" data-cf-range>
-              </label>
 
               <p class="sr-only" aria-live="polite" data-cf-live></p>
             </div>
@@ -1250,519 +1245,111 @@
              aria-labelledby="tab-comportamental" tabindex="0" hidden>
       <div class="container">
 
-        <!-- ---------- 01 · Identidade comportamental ---------- -->
         <div class="section">
           <div class="bprofile">
             <p class="bprofile__kicker">Perfil comportamental profissional</p>
             <h2 class="bprofile__name">Analítico Executor</h2>
-            <p class="bprofile__line">Pensamento crítico, disciplina na execução e curiosidade para melhorar processos.</p>
-
-            <dl class="bprofile__meta">
-              <div><dt>Perfil DISC</dt><dd>C / D</dd></div>
-              <div><dt>Tipologia registrada</dt><dd>ISTJ</dd></div>
-              <div><dt>Estilo de trabalho</dt><dd>Analítico e estruturado</dd></div>
-              <div><dt>Orientação de liderança</dt><dd>Técnica e colaborativa</dd></div>
-            </dl>
-
+            <p class="bprofile__line">Investigo causas, organizo prioridades e executo com critérios claros.</p>
             <ul class="bprofile__chips">
-              <li>Senso crítico</li>
+              <li>Pensamento crítico</li>
               <li>Visão sistêmica</li>
               <li>Autonomia</li>
               <li>Disciplina</li>
-              <li>Investigação</li>
-              <li>Qualidade</li>
-              <li>Melhoria contínua</li>
-              <li>Curiosidade técnica</li>
-              <li>Comunicação assertiva</li>
+              <li>Colaboração</li>
             </ul>
-
             <p class="bprofile__foot">
-              <strong>Analítico Executor</strong> sintetiza como trabalho: organizo demandas,
-              investigo causas e testo melhorias. Essa leitura reúne trajetória, avaliações
-              de autorrelato e feedback profissional.
+              Sete anos em manutenção metroferroviária moldaram minha atenção ao risco,
+              aos prazos e à validação de cada intervenção. Levo esse método para a TI,
+              a governança e a segurança defensiva.
             </p>
           </div>
         </div>
 
-        <!-- ---------- 02 · Resumo ---------- -->
         <div class="section">
-          <p class="section__label">Resumo</p>
-
-          <p class="thesis">
-            Fui formado num lugar onde errar o diagnóstico custa caro e a janela
-            para consertar é <em>fixa</em>. O resto da minha forma de trabalhar
-            vem daí.
-          </p>
-
+          <h2 class="section__title">Como trabalho</h2>
           <div class="arc">
             <article class="arc__card">
-              <p class="arc__k">Origem</p>
-              <h3 class="arc__h">Sete anos onde falha tem consequência física</h3>
-              <p class="arc__p">
-                Manutenção metroferroviária. Intervenção entre uma parada e outra do
-                sistema, sem prorrogação. Dali veio a sequência que ainda uso:
-                falha, impacto, diagnóstico, prioridade, intervenção,
-                restabelecimento.
-              </p>
+              <h3 class="arc__h">Investigar</h3>
+              <p class="arc__p">Entendo o impacto, separo fatos de hipóteses e avalio riscos antes de decidir.</p>
             </article>
-
             <article class="arc__card">
-              <p class="arc__k">Operação</p>
-              <h3 class="arc__h">Critério antes da decisão, registro depois dela</h3>
-              <p class="arc__p">
-                Separo fato de hipótese, procuro a causa antes da solução e escrevo
-                o critério antes de escolher. Em serviço de saúde isso não é zelo:
-                é o que mantém uma divergência técnica fora do campo contratual.
-              </p>
+              <h3 class="arc__h">Executar</h3>
+              <p class="arc__p">Defino prioridades e critérios de aceite, coordeno as partes envolvidas e valido a solução.</p>
             </article>
-
             <article class="arc__card">
-              <p class="arc__k">Fronteira</p>
-              <h3 class="arc__h">Delegar, e agir sem o quadro completo</h3>
-              <p class="arc__p">
-                Lidero por competência, não por cargo — e o custo disso é
-                centralizar. O que estou corrigindo: distribuir responsabilidade,
-                decidir com informação incompleta e falar para o interlocutor, não
-                para o registro.
-              </p>
+              <h3 class="arc__h">Documentar</h3>
+              <p class="arc__p">Registro decisões, evidências e próximos passos para facilitar a continuidade do trabalho.</p>
             </article>
           </div>
-
-          <blockquote class="creed">
-            <p>
-              A solução eficiente não é a mais complexa. É a que resolve o problema
-              correto, tem risco controlado e pode ser
-              <strong>validada, documentada e sustentada</strong> por quem vier depois.
-            </p>
-          </blockquote>
         </div>
 
-        <!-- ---------- 03 · Método ---------- -->
         <div class="section">
-          <p class="section__label">Método</p>
-          <h2 class="section__title">Como eu resolvo um problema, do diagnóstico à melhoria</h2>
-          <p class="prose prose--lead">
-            Esta é a parte verificável do perfil: não é a afirmação de que tenho senso
-            crítico, é a sequência que aplico — e que aparece registrada nos ADRs do
-            laboratório, nos critérios de aceite dos contratos e na documentação dos
-            projetos.
-          </p>
-
-          <ol class="method">
-            <li class="method__step">
-              <span class="method__n">01</span>
-              <h3>Compreender</h3>
-              <p>Identificar o problema real, o contexto e quem é impactado. O sintoma relatado raramente é o problema.</p>
-            </li>
-            <li class="method__step">
-              <span class="method__n">02</span>
-              <h3>Investigar</h3>
-              <p>Separar fato, hipótese, sintoma e evidência. Nessa ordem, e sem misturar as quatro coisas no mesmo parágrafo.</p>
-            </li>
-            <li class="method__step">
-              <span class="method__n">03</span>
-              <h3>Avaliar</h3>
-              <p>Riscos, dependências, impacto e alternativas. Inclusive a alternativa de não fazer nada.</p>
-            </li>
-            <li class="method__step">
-              <span class="method__n">04</span>
-              <h3>Decidir</h3>
-              <p>Escolher a solução adequada ao contexto, não a tecnicamente mais elegante.</p>
-            </li>
-            <li class="method__step">
-              <span class="method__n">05</span>
-              <h3>Executar</h3>
-              <p>Implementar de forma controlada, com ponto de retorno definido antes de começar.</p>
-            </li>
-            <li class="method__step">
-              <span class="method__n">06</span>
-              <h3>Validar</h3>
-              <p>Confirmar que a intervenção resolveu o problema original — não que o alarme parou de tocar.</p>
-            </li>
-            <li class="method__step">
-              <span class="method__n">07</span>
-              <h3>Documentar</h3>
-              <p>Registrar decisão, resultado e o que ficou em aberto. Decisão sem registro vira folclore em seis meses.</p>
-            </li>
-          </ol>
-        </div>
-
-        <!-- ---------- 04 · Traços ---------- -->
-        <div class="section">
-          <p class="section__label">Traços</p>
-          <h2 class="section__title">Cinco características, o que entregam e como eu as regulo</h2>
-          <p class="prose prose--lead">
-            Traço comportamental só vale alguma coisa quando vem com o mecanismo que o
-            mantém no lugar. Em cada um, o freio que eu uso.
-          </p>
-
+          <h2 class="section__title">Na prática</h2>
           <ul class="traits">
-
             <li class="trait">
-              <h3 class="trait__name">Preciso entender antes de decidir</h3>
-              <p class="trait__gives">
-                <span class="trait__tag trait__tag--up">Entrega</span>
-                Investigação de causa raiz em vez de contorno. Decisão que sobrevive a
-                ser questionada seis meses depois, porque o critério está escrito. No
-                laboratório de análise de logs são 20 ADRs: cada escolha registra o
-                porquê, não só o resultado.
-              </p>
-              <p class="trait__costs">
-                <span class="trait__tag trait__tag--reg">Como eu regulo</span>
-                Corto a investigação com uma pergunta: <em>que informação nova mudaria a
-                decisão?</em> Se a resposta é nenhuma, está decidido. É o freio contra o
-                impulso de buscar mais um dado antes de agir.
-              </p>
+              <h3 class="trait__name">Metrô BH</h3>
+              <p>Reorganizei a fila do GLPI por criticidade e complexidade, com aumento aproximado de 10% no volume de chamados atendidos.</p>
             </li>
-
             <li class="trait">
-              <h3 class="trait__name">Assumo a responsabilidade pelo resultado</h3>
-              <p class="trait__gives">
-                <span class="trait__tag trait__tag--up">Entrega</span>
-                Problema que chega até mim não volta sem resposta. No Hack2Hire criei
-                o repositório e assinei 31 dos 35 commits — backend, frontend e a
-                documentação técnica que ninguém queria escrever.
-              </p>
-              <p class="trait__costs">
-                <span class="trait__tag trait__tag--reg">Como eu regulo</span>
-                Delego a tarefa inteira, com critério e prazo definidos, em vez de entregar
-                o pedaço fácil e refazer o resto depois. É o contrapeso a assumir por
-                reflexo: competência que vira dependência é falha de escala, não vitória.
-              </p>
+              <h3 class="trait__name">INTS</h3>
+              <p>Atuei de forma proativa junto aos fornecedores durante a implantação de sistemas na UPA de Barbacena, permanecendo no local até a conclusão da entrega. Propus melhorias nos sistemas e processos para garantir qualidade e eficiência operacional.</p>
             </li>
-
             <li class="trait">
-              <h3 class="trait__name">Penso o serviço inteiro, não a camada</h3>
-              <p class="trait__gives">
-                <span class="trait__tag trait__tag--up">Entrega</span>
-                Aplicação, servidor, rede, identidade, fornecedor e usuário são um
-                serviço só. É o que permite ligar um incidente técnico ao impacto
-                assistencial e à cláusula contratual que ele aciona — e saber qual
-                dos três resolver primeiro.
-              </p>
-              <p class="trait__costs">
-                <span class="trait__tag trait__tag--reg">Como eu regulo</span>
-                Separo o que preciso <strong>ver</strong> do que preciso <strong>executar</strong>.
-                Visibilidade sobre a cadeia inteira é necessária para responder pelo
-                resultado; mandato sobre ela, não. Confundir as duas atropela fronteira
-                de time.
-              </p>
+              <h3 class="trait__name">Security Log Analysis Lab</h3>
+              <p>Investiguei padrões de autenticação em cenários fictícios e documentei as escolhas técnicas e as regras de detecção.</p>
             </li>
-
-            <li class="trait">
-              <h3 class="trait__name">Registro a decisão, não apenas o resultado</h3>
-              <p class="trait__gives">
-                <span class="trait__tag trait__tag--up">Entrega</span>
-                Termo de referência, critério de aceite, evidência de entrega,
-                registro de decisão. Em contrato de serviço de saúde isso não é
-                burocracia: é o que separa divergência técnica de disputa contratual.
-              </p>
-              <p class="trait__costs">
-                <span class="trait__tag trait__tag--reg">Como eu regulo</span>
-                Escrevo para quem vai herdar o sistema, não para o arquivo. O teste é
-                direto: essa pessoa opera sem precisar me perguntar nada. Documento que
-                ninguém lê é custo disfarçado de zelo.
-              </p>
-            </li>
-
-            <li class="trait">
-              <h3 class="trait__name">Confronto com evidência, não com posição</h3>
-              <p class="trait__gives">
-                <span class="trait__tag trait__tag--up">Entrega</span>
-                Argumento, evidência, conclusão — nessa ordem, com fornecedor, com
-                área técnica e com cliente. Discordo de quem me paga quando tenho
-                dado para sustentar, e aceito estar errado quando o dado é do outro
-                lado.
-              </p>
-              <p class="trait__costs">
-                <span class="trait__tag trait__tag--reg">Como eu regulo</span>
-                Ajusto o formato ao interlocutor: a mesma conclusão precisa de versões
-                diferentes para área técnica, para gestão e para cliente. Estar certo e
-                ser eficaz são problemas distintos, e a precisão lógica não recupera o
-                que a forma estragou.
-              </p>
-            </li>
-
           </ul>
         </div>
 
-        <!-- ---------- 05 · Instrumentos ---------- -->
         <div class="section">
-          <p class="section__label">Instrumentos</p>
-          <h2 class="section__title">O que as avaliações registram, e o quanto isso vale</h2>
-
+          <h2 class="section__title">Avaliações comportamentais</h2>
           <div class="assess">
-
-            <div class="assess__card">
+            <article class="assess__card">
               <div class="assess__head">
-                <h3>Perfil DISC</h3>
-                <span class="assess__date">maio de 2026 · processo admissional</span>
+                <h3>DISC · C/D</h3>
+                <span class="assess__date">maio de 2026</span>
               </div>
-
-              <div class="disc__top">
-                <div class="donut" aria-hidden="true">
-                  <span class="donut__core">
-                    <strong>C/D</strong>
-                    <small>DISC</small>
-                  </span>
-                </div>
-                <p class="disc__lead">
-                  <strong>Conformidade predominante com Dominância secundária.</strong>
-                  Compreender o problema, reunir informação, estabelecer critério e
-                  então agir sobre ele.
-                </p>
-              </div>
-
               <dl class="disc">
-                <div class="disc__row">
-                  <dt>C <span>Conformidade</span></dt>
-                  <dd>
-                    <span class="disc__bar disc__bar--c" style="--v:34.62%"></span>
-                    <span class="disc__val">34,62%</span>
-                  </dd>
-                  <p class="disc__desc">Precisão, análise, qualidade e critério objetivo.</p>
-                </div>
-                <div class="disc__row">
-                  <dt>D <span>Dominância</span></dt>
-                  <dd>
-                    <span class="disc__bar disc__bar--d" style="--v:25.00%"></span>
-                    <span class="disc__val">25,00%</span>
-                  </dd>
-                  <p class="disc__desc">Decisão, iniciativa, autonomia e resolução.</p>
-                </div>
-                <div class="disc__row">
-                  <dt>S <span>Estabilidade</span></dt>
-                  <dd>
-                    <span class="disc__bar disc__bar--s" style="--v:20.51%"></span>
-                    <span class="disc__val">20,51%</span>
-                  </dd>
-                  <p class="disc__desc">Consistência, persistência e previsibilidade.</p>
-                </div>
-                <div class="disc__row">
-                  <dt>I <span>Influência</span></dt>
-                  <dd>
-                    <span class="disc__bar disc__bar--i" style="--v:19.87%"></span>
-                    <span class="disc__val">19,87%</span>
-                  </dd>
-                  <p class="disc__desc">Comunicação, interação e capacidade de influência.</p>
-                </div>
+                <div class="disc__row"><dt>C <span>Conformidade</span></dt><dd><span class="disc__bar disc__bar--c" style="--v:34.62%"></span><span class="disc__val">34,62%</span></dd></div>
+                <div class="disc__row"><dt>D <span>Dominância</span></dt><dd><span class="disc__bar disc__bar--d" style="--v:25%"></span><span class="disc__val">25,00%</span></dd></div>
+                <div class="disc__row"><dt>S <span>Estabilidade</span></dt><dd><span class="disc__bar disc__bar--s" style="--v:20.51%"></span><span class="disc__val">20,51%</span></dd></div>
+                <div class="disc__row"><dt>I <span>Influência</span></dt><dd><span class="disc__bar disc__bar--i" style="--v:19.87%"></span><span class="disc__val">19,87%</span></dd></div>
               </dl>
-
-              <p class="assess__read">
-                <strong>Leitura:</strong> a combinação é compatível com investigação
-                técnica, segurança defensiva, análise de risco, governança e resolução
-                estruturada de problemas. Compatibilidade não é comprovação de aptidão
-                — para isso existe a aba de portfólio.
-              </p>
-            </div>
-
-            <div class="assess__card">
-              <div class="assess__head">
-                <h3>Tipologia</h3>
-                <span class="assess__date">resultado recorrente</span>
-              </div>
-
-              <p class="mbti__code">ISTJ <span>Logístico · Inspetor</span></p>
-              <p class="assess__body">
-                Perfil predominantemente prático, responsável, metódico e orientado a
-                fatos, estrutura e compromissos.
-              </p>
-
-              <dl class="mbti">
-                <div><dt>I — Introversão</dt><dd>Reflexão e concentração individual.</dd></div>
-                <div><dt>S — Sensação</dt><dd>Valorização de fatos e informação concreta.</dd></div>
-                <div><dt>T — Pensamento</dt><dd>Decisão orientada por critério lógico.</dd></div>
-                <div><dt>J — Julgamento</dt><dd>Preferência por planejamento e estrutura.</dd></div>
-              </dl>
-
+              <p class="assess__body">Predominância de análise, precisão e iniciativa.</p>
+            </article>
+            <article class="assess__card">
+              <div class="assess__head"><h3>Tipologia ISTJ</h3><span class="assess__date">resultado recorrente</span></div>
+              <p class="assess__body">Orientação a fatos, planejamento, responsabilidade e execução.</p>
               <div class="mbti__ctx">
-                <p class="mbti__ctxtitle">Traços contextuais observados</p>
-                <p class="assess__body">
-                  <strong>ESTJ</strong> — coordenação, objetividade e execução
-                  operacional. <strong>INTJ</strong> — visão sistêmica, estratégia e
-                  questionamento de processo.
-                </p>
-                <p class="assess__body">
-                  Não são resultados simultâneos: ISTJ é o resultado registrado, os
-                  outros dois são aproximações interpretativas do comportamento em
-                  contextos específicos. Também não atribuo percentuais às dimensões,
-                  porque esse dado não existe no laudo.
-                </p>
+                <h3>Recrutamento Inteligente</h3>
+                <p class="assess__date">02/12/2026</p>
+                <p class="assess__body">Organização, abertura a novas ideias e comunicação assertiva.</p>
               </div>
-            </div>
-
+            </article>
           </div>
-
-          <article class="assess__card">
-            <div class="assess__head">
-              <h3>Teste comportamental do Recrutamento Inteligente</h3>
-              <span class="assess__date">02/12/2026 · autorrelato</span>
-            </div>
-            <p>O teste destacou organização, abertura a ideias e assertividade.
-              Na prática, essas características aparecem em três situações:</p>
-            <ul>
-              <li><strong>Disciplina na execução.</strong> No Metrô BH, reorganizei a fila do GLPI
-                por criticidade e complexidade, com aumento aproximado de 10% no volume
-                de chamados atendidos.</li>
-              <li><strong>Curiosidade e abertura a melhorias.</strong> No Security Log Analysis Lab,
-                testei hipóteses com eventos fictícios e documentei as regras e as evidências
-                que sustentam cada alerta.</li>
-              <li><strong>Comunicação direta e colaborativa.</strong> No INTS, alinhei demandas
-                com equipes assistenciais e fornecedores, usei critérios de aceite para
-                verificar entregas e documentei evidências de incidentes.</li>
-            </ul>
-          </article>
+          <p class="section__note">Resultados de autorrelato interpretados no contexto da trajetória profissional.</p>
         </div>
-      </div>
 
-      <!-- Faixa de ressalva, de ponta a ponta -->
-      <aside class="caveat">
-        <p>
-          <strong>Como ler as avaliações.</strong> Os três questionários registram como
-          percebo meu estilo de trabalho em contextos específicos. Os exemplos da
-          trajetória e dos projetos mostram como essas características aparecem na prática.
-        </p>
-      </aside>
-
-      <div class="container">
-
-        <!-- ---------- 06 · Perspectiva externa ---------- -->
         <div class="section">
-          <p class="section__label">Perspectiva externa</p>
-          <h2 class="section__title">O que outras pessoas observaram, e o que é leitura minha</h2>
-          <p class="prose prose--lead">
-            A distinção importa: característica reconhecida por terceiro tem peso
-            diferente de característica que eu mesmo inferi do meu histórico. As duas
-            estão aqui, separadas.
-          </p>
-
+          <h2 class="section__title">Colaboração e desenvolvimento</h2>
           <div class="fit">
             <div class="fit__col fit__col--yes">
-              <h3 class="fit__title">Reconhecido por terceiros</h3>
+              <h3 class="fit__title">O que levo para a equipe</h3>
               <ul>
-                <li>Capacidade analítica</li>
-                <li>Comprometimento</li>
-                <li>Disciplina</li>
-                <li>Curiosidade técnica</li>
-                <li>Aprendizado contínuo</li>
-                <li>Dedicação</li>
-              </ul>
-              <p class="fit__src">Origem: recomendação profissional registrada no LinkedIn.</p>
-            </div>
-            <div class="fit__col fit__col--infer">
-              <h3 class="fit__title">Inferido da trajetória</h3>
-              <ul>
-                <li>Resiliência operacional</li>
-                <li>Adaptabilidade</li>
-                <li>Senso de responsabilidade</li>
-                <li>Orientação a resultado</li>
-              </ul>
-              <p class="fit__src">Origem: leitura do próprio histórico — ambiente operacional crítico, transição de carreira e diversidade de funções.</p>
-            </div>
-          </div>
-        </div>
-
-        <!-- ---------- 07 · Matriz ---------- -->
-        <div class="section">
-          <p class="section__label">Matriz comportamental</p>
-          <h2 class="section__title">Força e desenvolvimento, lado a lado</h2>
-
-          <div class="matrix" role="table" aria-label="Matriz comportamental: dimensão, característica forte e desenvolvimento contínuo">
-            <div class="matrix__head" role="row">
-              <span role="columnheader">Dimensão</span>
-              <span role="columnheader">Característica forte</span>
-              <span role="columnheader">Desenvolvimento contínuo</span>
-            </div>
-            <div class="matrix__row" role="row">
-              <span role="cell" data-l="Dimensão">Pensamento analítico</span>
-              <span role="cell" data-l="Forte">Investigação criteriosa</span>
-              <span role="cell" data-l="Desenvolvimento">Evitar excesso de análise</span>
-            </div>
-            <div class="matrix__row" role="row">
-              <span role="cell" data-l="Dimensão">Senso crítico</span>
-              <span role="cell" data-l="Forte">Questionamento de premissas</span>
-              <span role="cell" data-l="Desenvolvimento">Equilibrar crítica e pragmatismo</span>
-            </div>
-            <div class="matrix__row" role="row">
-              <span role="cell" data-l="Dimensão">Organização</span>
-              <span role="cell" data-l="Forte">Controle e rastreabilidade</span>
-              <span role="cell" data-l="Desenvolvimento">Desenvolver flexibilidade</span>
-            </div>
-            <div class="matrix__row" role="row">
-              <span role="cell" data-l="Dimensão">Qualidade</span>
-              <span role="cell" data-l="Forte">Exigência técnica</span>
-              <span role="cell" data-l="Desenvolvimento">Priorizar melhorias pelo impacto</span>
-            </div>
-            <div class="matrix__row" role="row">
-              <span role="cell" data-l="Dimensão">Persistência</span>
-              <span role="cell" data-l="Forte">Continuidade diante de obstáculos</span>
-              <span role="cell" data-l="Desenvolvimento">Reconhecer quando mudar de estratégia</span>
-            </div>
-            <div class="matrix__row" role="row">
-              <span role="cell" data-l="Dimensão">Comunicação</span>
-              <span role="cell" data-l="Forte">Clareza e objetividade</span>
-              <span role="cell" data-l="Desenvolvimento">Adaptar ao interlocutor</span>
-            </div>
-            <div class="matrix__row" role="row">
-              <span role="cell" data-l="Dimensão">Liderança</span>
-              <span role="cell" data-l="Forte">Autoridade fundamentada em competência</span>
-              <span role="cell" data-l="Desenvolvimento">Delegação e desenvolvimento da equipe</span>
-            </div>
-            <div class="matrix__row" role="row">
-              <span role="cell" data-l="Dimensão">Responsabilidade</span>
-              <span role="cell" data-l="Forte">Comprometimento com entregas</span>
-              <span role="cell" data-l="Desenvolvimento">Distribuição equilibrada</span>
-            </div>
-            <div class="matrix__row" role="row">
-              <span role="cell" data-l="Dimensão">Autonomia</span>
-              <span role="cell" data-l="Forte">Iniciativa e independência</span>
-              <span role="cell" data-l="Desenvolvimento">Fortalecer decisão colaborativa</span>
-            </div>
-            <div class="matrix__row" role="row">
-              <span role="cell" data-l="Dimensão">Tomada de decisão</span>
-              <span role="cell" data-l="Forte">Critério lógico e evidência</span>
-              <span role="cell" data-l="Desenvolvimento">Atuar com informação incompleta</span>
-            </div>
-          </div>
-        </div>
-
-        <!-- ---------- 08 · Ambiente ---------- -->
-        <div class="section">
-          <p class="section__label">Ambiente</p>
-          <h2 class="section__title">O ambiente em que eu rendo mais</h2>
-          <p class="prose prose--lead">
-            Encaixe é informação útil para os dois lados. Estas são as condições em que
-            eu entrego o melhor trabalho, e o que eu coloco do meu lado da mesa.
-          </p>
-
-          <div class="fit">
-            <div class="fit__col fit__col--yes">
-              <h3 class="fit__title">Condições de melhor desempenho</h3>
-              <ul>
-                <li>a responsabilidade de cada parte está definida, e dá para saber quem responde pelo quê</li>
-                <li>tenho acesso à informação que afeta o resultado pelo qual respondo</li>
-                <li>existe critério de aceite escrito, não combinado de boca</li>
-                <li>questionar o processo é bem-vindo, e a resposta não é "sempre foi assim"</li>
-                <li>o problema é complexo e a consequência é real</li>
+                <li>Responsabilidade pelas entregas e clareza na comunicação.</li>
+                <li>Disciplina de operação crítica e aprendizado contínuo.</li>
+                <li>Capacidade de conectar aspectos técnicos, gestão e necessidades do usuário.</li>
               </ul>
             </div>
             <div class="fit__col fit__col--infer">
-              <h3 class="fit__title">O que eu trago para o time</h3>
+              <h3 class="fit__title">O que desenvolvo</h3>
               <ul>
-                <li>registro da decisão, não só do resultado — quem chega depois entende o porquê</li>
-                <li>tradução entre camada técnica, gestão e cliente, sem perder a precisão</li>
-                <li>disciplina de procedimento vinda de sete anos em operação crítica</li>
-                <li>disposição para discordar com evidência, e para aceitar o dado contrário</li>
-                <li>o problema resolvido na causa, não contornado</li>
+                <li>Delegação e decisão colaborativa.</li>
+                <li>Agilidade para decidir com informação suficiente.</li>
+                <li>Comunicação adequada ao interlocutor e ao contexto.</li>
               </ul>
             </div>
           </div>
-
-          <p class="section__note">
-            Avaliação de referência: maio de 2026. Resultados futuros serão registrados
-            com data, instrumento e contexto, para comparação — variação de percentual
-            entre instrumentos diferentes não significa evolução nem regressão.
-          </p>
         </div>
 
       </div>

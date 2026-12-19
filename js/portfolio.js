@@ -13,7 +13,6 @@
   var stage  = pf.querySelector('[data-cf-stage]');
   var track  = pf.querySelector('[data-cf-track]');
   var dotsEl = pf.querySelector('[data-cf-dots]');
-  var range  = pf.querySelector('[data-cf-range]');
   var live   = pf.querySelector('[data-cf-live]');
   var glow   = pf.querySelector('[data-cf-glow]');
   var prevBt = pf.querySelector('[data-cf-prev]');
@@ -112,7 +111,6 @@
     Array.prototype.forEach.call(dotsEl.children, function (dot, i) {
       dot.setAttribute('aria-current', i === index ? 'true' : 'false');
     });
-    if (range) range.value = String(index);
     if (prevBt) prevBt.disabled = index === 0;
     if (nextBt) nextBt.disabled = index === visible.length - 1;
 
@@ -140,15 +138,10 @@
       b.addEventListener('click', function () { go(i); });
       dotsEl.appendChild(b);
     });
-    if (range) {
-      range.max = String(Math.max(0, visible.length - 1));
-      range.setAttribute('aria-label', 'Percorrer os ' + visible.length + ' projetos');
-    }
   }
 
   if (prevBt) prevBt.addEventListener('click', function () { go(index - 1); });
   if (nextBt) nextBt.addEventListener('click', function () { go(index + 1); });
-  if (range) range.addEventListener('input', function () { go(Number(range.value)); });
 
   stage.addEventListener('keydown', function (e) {
     var k = e.key;
@@ -226,7 +219,7 @@
   function applyFilter(key) {
     visible = items.filter(function (item) {
       var dom = item.getAttribute('data-dom') || '';
-      return dom.split(/\s+/).indexOf(key) !== -1;
+      return key === 'todos' || dom.split(/\s+/).indexOf(key) !== -1;
     });
 
     items.forEach(function (item) {
