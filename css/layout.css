@@ -159,7 +159,7 @@
 .hero__content {
   position: relative;
   z-index: 2;
-  max-width: 62ch;
+  width: min(92ch, 100%);
 }
 
 .hero__avatar {
@@ -220,6 +220,7 @@
   font-size: var(--fs-md);
   color: var(--c-text-muted);
   margin-bottom: var(--sp-8);
+  text-wrap: pretty;
 }
 
 /* ---------- Links de contato ---------- */
